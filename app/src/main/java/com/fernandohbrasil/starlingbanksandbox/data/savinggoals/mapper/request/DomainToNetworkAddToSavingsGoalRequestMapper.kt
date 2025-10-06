@@ -1,0 +1,8 @@
+package com.fernandohbrasil.starlingbanksandbox.data.savinggoals.mapper.request
+
+import com.fernandohbrasil.starlingbanksandbox.data.savinggoals.model.request.NetworkAddToSavingsGoalRequest
+import com.fernandohbrasil.starlingbanksandbox.domain.savinggoals.model.AddToSavingsGoalRequest
+
+interface DomainToNetworkAddToSavingsGoalRequestMapper {
+    fun map(addToSavingsGoalRequest: AddToSavingsGoalRequest): NetworkAddToSavingsGoalRequest
+}

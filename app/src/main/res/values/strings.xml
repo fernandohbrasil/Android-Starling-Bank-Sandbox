@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Android Starling Bank Sandbox</string>
+    
+    <!-- Account -->
+    <string name="select_account">Select Account</string>
+    <string name="select_an_account">Select an account</string>
+    <string name="account_list_item">%1$s (%2$s)</string>
+    <string name="loading_accounts">Loading Accounts...</string>
+
+    <!-- Week Selector -->
+    <string name="select_week">Select Week</string>
+    <string name="previous_week">Previous week</string>
+    <string name="next_week">Next week</string>
+    <string name="select_a_week">Select a week</string>
+    <string name="current_week">Current Week</string>
+
+    <!-- Round Up -->
+    <string name="round_up_title">Starling Bank Round Up</string>
+    <string name="search_transactions">Search Transactions</string>
+    <string name="transaction_details">Transaction Details</string>
+    <string name="show_details">Show Details</string>
+    <string name="hide_details">Hide Details</string>
+    <string name="round_up_summary">Round Up Summary</string>
+    <string name="total_round_up">Total Round Up: %1$s</string>
+    <string name="from_transactions">From %1$d transactions</string>
+
+    <!-- Savings Goals -->
+    <string name="save_amount_to_savings_goal">Save %1$s to Savings Goal</string>
+    <string name="choose_where_to_save">Choose where to save your round-up:</string>
+    <string name="hide_existing_goals">Hide Existing Goals</string>
+    <string name="select_existing_savings_goal">Select Existing Savings Goal (%1$d)</string>
+    <string name="saved_amount">Saved: %1$s</string>
+    <string name="create_new_savings_goal">Create New Savings Goal</string>
+    <string name="add_money">Add Money</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm_transfer">Confirm Transfer</string>
+    <string name="add_amount_to_goal">Add %1$s to "%2$s"?</string>
+    <string name="default_round_up_goal_name">Round Up Savings %1$d</string>
+    <string name="create_goal">Create Goal</string>
+    <string name="create_new_goal_and_add">Create a new savings goal and add %1$s to it?</string>
+    <string name="goal_name_label">Goal name</string>
+
+    <!-- Transactions -->
+    <string name="transaction_fallback">Transaction</string>
+    <string name="amount_label">Amount: %1$s</string>
+    <string name="round_up_label">Round Up: %1$s</string>
+
+    <!-- Snackbars -->
+    <string name="no_eligible_transactions">No round-up eligible transactions found</string>
+    <string name="round_up_saved_successfully">Round-up saved successfully!</string>
+    <string name="failed_with_message">Failed: %1$s</string>
+    <string name="no_transactions_for_week">No transactions found for the selected week</string>
+    <string name="no_eligible_transactions_for_week">No round-up eligible transactions found for the selected week</string>
+</resources>
